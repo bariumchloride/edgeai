@@ -1,0 +1,211 @@
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 280px;
+    height: 100vh;
+    background: var(--sidebar-bg);
+    display: flex;
+    flex-direction: column;
+    z-index: 100;
+    overflow-y: auto;
+    transition: transform var(--transition-normal);
+}
+
+.sidebar.hidden {
+    transform: translateX(-100%);
+}
+
+.sidebar-header {
+    padding: var(--space-xl);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+.logo-icon {
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: var(--accent-gradient);
+    border-radius: var(--radius-md);
+    color: white;
+}
+
+.logo-text h1 {
+    font-size: 1.125rem;
+    color: white;
+    margin: 0;
+}
+
+.logo-text span {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.sidebar-nav {
+    flex: 1;
+    padding: var(--space-lg);
+    overflow-y: auto;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-md);
+    border-radius: var(--radius-md);
+    color: var(--text-secondary);
+    transition: all var(--transition-fast);
+    margin-bottom: var(--space-sm);
+    font-size: 0.875rem;
+}
+
+.nav-item:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+}
+
+.nav-item.active {
+    background: var(--accent-primary);
+    color: white;
+}
+
+.home-link {
+    margin-bottom: var(--space-lg);
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: var(--space-lg);
+}
+
+.nav-section {
+    margin-bottom: var(--space-xl);
+}
+
+.nav-section-title-container {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-xs);
+}
+
+.nav-section-title {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: #eeeeee;
+    letter-spacing: 0.025em;
+    text-transform: uppercase;
+}
+
+.nav-section-subtitle {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-bottom: var(--space-md);
+    margin-left: 0;
+}
+
+.weeks-list {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.week-item-container {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+}
+
+.week-item {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-sm) var(--space-md);
+    border-radius: var(--radius-md);
+    color: var(--text-muted);
+    transition: all var(--transition-fast);
+    cursor: pointer;
+    font-size: 0.8125rem;
+}
+
+.week-item:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+}
+
+.week-item.active {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+.week-number {
+    font-weight: 700;
+    color: var(--accent-tertiary);
+    min-width: 28px;
+}
+
+.week-item.active .week-number {
+    color: white;
+}
+
+.week-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.week-title {
+    font-weight: 500;
+}
+
+.week-days {
+    font-size: 0.7rem;
+    color: #777777;
+}
+
+/* Checkbox Styles for Dark Sidebar */
+.checkmark {
+    background-color: var(--bg-primary);
+    border-color: var(--border-color);
+}
+
+.phase-checkbox-label:hover input~.checkmark,
+.week-checkbox-label:hover input~.checkmark {
+    background-color: var(--bg-tertiary);
+}
+
+.sidebar-footer {
+    padding: var(--space-xl);
+    border-top: 1px solid var(--border-color);
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.progress-header {
+    color: var(--text-muted);
+}
+
+.progress-percent {
+    color: white;
+}
+
+.progress-bar {
+    height: 4px;
+    background: var(--bg-primary);
+}
+
+@media (max-width: 1024px) {
+    .sidebar {
+        transform: translateX(-100%);
+    }
+
+    .sidebar.open {
+        transform: translateX(0);
+    }
+}

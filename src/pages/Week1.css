@@ -1,0 +1,159 @@
+.week-page {
+    padding-bottom: var(--space-3xl);
+}
+
+/* Week Header */
+.week-header {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: var(--space-2xl);
+    margin-bottom: var(--space-2xl);
+    box-shadow: var(--shadow-sm);
+}
+
+.week-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    background: var(--bg-primary);
+    border-radius: var(--radius-full);
+    color: var(--accent-primary);
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-bottom: var(--space-md);
+    text-transform: uppercase;
+    border: 1px solid var(--border-color);
+}
+
+.week-header h1 {
+    font-size: 2.25rem;
+    margin-bottom: var(--space-sm);
+    color: #ffffff;
+}
+
+.week-subtitle {
+    font-size: 1.125rem;
+    color: var(--text-secondary);
+    margin-bottom: var(--space-lg);
+}
+
+.week-meta {
+    display: flex;
+    justify-content: flex-start;
+    gap: var(--space-xl);
+}
+
+.meta-item {
+    color: var(--text-muted);
+    font-size: 0.8125rem;
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+}
+
+/* Why Section */
+.why-section {
+    margin-bottom: var(--space-2xl);
+}
+
+.highlight-box {
+    background: rgba(59, 130, 246, 0.1);
+    /* Subtle blue tint for dark mode */
+    border: 1px solid rgba(59, 130, 246, 0.3);
+    color: var(--text-secondary);
+}
+
+/* Day Sections */
+.day-section {
+    margin-bottom: var(--space-2xl);
+    padding: var(--space-xl);
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.day-header {
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: var(--space-md);
+    margin-bottom: var(--space-lg);
+}
+
+.day-number {
+    width: 40px;
+    height: 40px;
+    font-size: 1.125rem;
+    background: var(--bg-primary);
+    color: #ffffff;
+    border: 1px solid var(--border-color);
+}
+
+.day-number.project {
+    background: rgba(245, 158, 11, 0.1);
+    color: var(--warning);
+    border-color: rgba(245, 158, 11, 0.3);
+}
+
+.day-title h3 {
+    font-size: 1.25rem;
+    color: #ffffff;
+}
+
+/* Formula Cards */
+.formula-card {
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+}
+
+.formula-card code {
+    background: var(--bg-secondary) !important;
+    color: #ffffff !important;
+}
+
+/* Project Card */
+.project-card {
+    background: var(--bg-tertiary);
+    border: 1px solid var(--border-color);
+    border-left: 4px solid var(--accent-primary);
+    border-radius: var(--radius-md);
+    padding: var(--space-xl);
+}
+
+.project-card h4 {
+    color: #ffffff;
+    font-size: 1.25rem;
+}
+
+.spec-card {
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+}
+
+/* Navigation Buttons */
+.nav-buttons {
+    margin-top: var(--space-2xl);
+    border-top: 1px solid var(--border-color);
+    padding-top: var(--space-2xl);
+}
+
+/* Summaries */
+.summary-item {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+}
+
+.summary-number {
+    background: none;
+    -webkit-text-fill-color: var(--accent-primary);
+    color: var(--accent-primary);
+}
+
+@media (max-width: 768px) {
+    .week-header {
+        padding: var(--space-lg);
+    }
+
+    .week-meta {
+        gap: var(--space-md);
+    }
+}
